@@ -68,34 +68,6 @@
     revealEls.forEach(function (el) { el.classList.add('visible'); });
   }
 
-  /* ---------- Contatori animati ---------- */
-  var counters = document.querySelectorAll('[data-count]');
-  function animateCount(el) {
-    var target = parseInt(el.getAttribute('data-count'), 10) || 0;
-    if (reduceMotion.matches) { el.textContent = String(target); return; }
-    var duration = 1400, t0 = null;
-    function tick(t) {
-      if (!t0) t0 = t;
-      var p = Math.min((t - t0) / duration, 1);
-      var eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = String(Math.round(target * eased));
-      if (p < 1) requestAnimationFrame(tick);
-    }
-    el.textContent = '0';
-    requestAnimationFrame(tick);
-  }
-  if ('IntersectionObserver' in window) {
-    var countIO = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          animateCount(entry.target);
-          countIO.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.5 });
-    counters.forEach(function (el) { countIO.observe(el); });
-  }
-
   /* ---------- Parallax leggero sull'hero ---------- */
   var heroImg = document.getElementById('heroImg');
   if (heroImg && !reduceMotion.matches) {
@@ -276,7 +248,7 @@
                  'Email: ' + (email || '(non indicata)') + '\n' +
                  'Richiesta: ' + tipo + '\n\n' +
                  'Messaggio:\n' + (messaggio || '(nessun messaggio)');
-      var mailto = 'mailto:' + (C.email || 'info@tuodominio.it') +
+      var mailto = 'mailto:' + (C.email || 'studiofabiano3@gmail.com') +
         '?subject=' + encodeURIComponent(subject) +
         '&body=' + encodeURIComponent(body);
 
