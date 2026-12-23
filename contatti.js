@@ -1,15 +1,15 @@
 /* ============================================================
    DATI DI CONTATTO DELLO STUDIO — UNICO PUNTO DA MODIFICARE
-   Telefono, email e sede sono quelli veri dello studio.
-   Resta segnaposto solo il numero WhatsApp, non ancora fornito:
-   intestazione, sezione contatti, footer, pulsante WhatsApp
+   Telefono, email, WhatsApp e sede sono quelli veri dello studio.
+   Intestazione, sezione contatti, footer, pulsante WhatsApp
    e modulo leggono automaticamente da questo file.
    ============================================================ */
 window.SITE_CONTACTS = {
   nomeStudio: "Studio Fabiano",
   telefonoDisplay: "0883 616061",
   telefonoHref: "tel:0883616061",
-  whatsappHref: "https://wa.me/390000000000",
+  whatsappDisplay: "3392600900",
+  whatsappHref: "https://wa.me/393392600900",
   email: "studiofabiano3@gmail.com",
   emailHref: "mailto:studiofabiano3@gmail.com",
   email2: "antoniofabiano204@gmail.com",
