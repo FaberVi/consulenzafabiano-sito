@@ -228,3 +228,20 @@ section[id]{scroll-margin-top:84px}
   .btn:hover,.card:hover,.whatsapp-float:hover{transform:none}
   .scroll-cue span,.brand-mark{animation:none}
 }
+
+/* Pagine servizio dedicate (Blocco 2 SEO) */
+.hero-page{min-height:auto}
+.hero-page .hero-bg{background:var(--green-900)}
+.hero-page .hero-content{padding:3.2rem 0 3.8rem}
+.hero-page h1{max-width:22ch}
+.breadcrumb{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;list-style:none;margin:0 0 1.4rem;padding:0;font-weight:700;font-size:.92rem;color:#cfe0c3}
+.breadcrumb li{display:inline-flex;align-items:center;gap:.35rem}
+.breadcrumb li:not(:last-child)::after{content:"\203A";color:#f0cd7e;margin-left:.35rem}
+.breadcrumb a{color:#f0cd7e;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.breadcrumb a:hover{text-decoration:underline}
+.breadcrumb [aria-current="page"]{color:#fff}
+.page-lead{font-size:1.12rem;color:#44513d;max-width:46rem}
+.contact-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.contact-cards .contact-list{margin-top:0;height:100%}
+@media(max-width:900px){.contact-cards{grid-template-columns:1fr}}
+@media(max-width:580px){.hero-page .hero-content{padding:2.6rem 0 3rem}}
